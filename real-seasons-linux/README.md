@@ -7,7 +7,7 @@ You add your own season mods; the program loads the right one before the game st
 
 ## Download
 
-Get the files from the **Releases** page of this repository:
+Download only from the author's official website: https://fairmods.blogspot.com
 
 | Game | File |
 |---|---|
@@ -52,6 +52,13 @@ Season mods are **not included**. Realistic Seasons mods by Grimes: https://grim
 Run `./build.sh`. It downloads the build tools and libraries; results go to `dist/`.
 
 `savefile.py` is under MPL 2.0. Bundled libraries keep their own licences: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and `THIRD-PARTY-LICENSES.zip` in the release.
+
+☕ Support FairMods
+If you enjoy FairMods and appreciate my work, consider supporting the project by buying me a coffee!
+
+Support FairMods on BuyCoffee
+
+Every coffee helps support the development and maintenance of FairMods. Thank you for your support! ❤️
 
 ## Licence
 
