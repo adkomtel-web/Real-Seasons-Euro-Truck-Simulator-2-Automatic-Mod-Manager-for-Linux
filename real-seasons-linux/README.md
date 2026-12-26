@@ -53,10 +53,15 @@ Run `./build.sh`. It downloads the build tools and libraries; results go to `dis
 
 `savefile.py` is under MPL 2.0. Bundled libraries keep their own licences: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and `THIRD-PARTY-LICENSES.zip` in the release.
 
-☕ Support FairMods
+## ☕ Support FairMods
+
 If you enjoy FairMods and appreciate my work, consider supporting the project by buying me a coffee!
 
-Support FairMods on BuyCoffee
+<p align="center">
+  <a href="https://buycoffee.to/fairmods">
+    <img src="https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_FairMods-orange?style=for-the-badge" alt="Support FairMods on BuyCoffee" />
+  </a>
+</p>
 
 Every coffee helps support the development and maintenance of FairMods. Thank you for your support! ❤️
 
