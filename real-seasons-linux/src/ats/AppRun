@@ -1,0 +1,25 @@
+#!/bin/sh
+D="$(dirname "$(readlink -f "$0")")"
+for v in GI_TYPELIB_PATH GDK_PIXBUF_MODULE_FILE GSETTINGS_SCHEMA_DIR XDG_DATA_DIRS GTK_PATH GTK_DATA_PREFIX GTK_EXE_PREFIX FONTCONFIG_FILE GIO_MODULE_DIR PYTHONHOME GTK_USE_PORTAL XKB_CONFIG_ROOT XLOCALEDIR PATH XKB_CONFIG_ROOT XLOCALEDIR; do
+  eval "val=\${$v}"; [ -n "$val" ] && export "ORIG_$v=$val"
+done
+export PYTHONHOME="$D/usr" PYTHONDONTWRITEBYTECODE=1
+export GI_TYPELIB_PATH="$D/usr/lib/girepository-1.0"
+export GSETTINGS_SCHEMA_DIR="$D/usr/share/glib-2.0/schemas"
+export XDG_DATA_DIRS="$D/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+export GTK_EXE_PREFIX="$D/usr" GTK_DATA_PREFIX="$D/usr" GTK_PATH="$D/usr/lib/gtk-3.0"
+export GIO_MODULE_DIR="$D/usr/lib/gio/modules"
+export XKB_CONFIG_ROOT="$D/usr/share/xkb-bundle" XLOCALEDIR="$D/usr/share/X11/locale"
+[ -f /etc/fonts/fonts.conf ] && export FONTCONFIG_FILE=/etc/fonts/fonts.conf
+# klawiatura: najpierw pliki systemu, w razie braku te z AppImage
+for x in /usr/share/X11/xkb "$D/usr/share/xkeyboard-config-2" "$D/usr/share/X11/xkb"; do
+  [ -f "$x/rules/evdev" ] && { export XKB_CONFIG_ROOT="$x"; break; }
+done
+for x in /usr/share/X11/locale "$D/usr/share/X11/locale"; do
+  [ -d "$x" ] && { export XLOCALEDIR="$x"; break; }
+done
+# lista modułów obrazów zawiera pełne ścieżki, więc tworzymy ją przy starcie
+TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
+export GDK_PIXBUF_MODULE_FILE="$TMP/loaders.cache"
+"$D/usr/bin/gdk-pixbuf-query-loaders" "$D"/usr/lib/gdk-pixbuf-2.0/*/loaders/*.so > "$GDK_PIXBUF_MODULE_FILE"
+"$D/usr/bin/python3" "$D/app/real_seasons.py" "$@"

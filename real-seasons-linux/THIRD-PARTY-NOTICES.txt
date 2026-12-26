@@ -1,0 +1,113 @@
+Components bundled in the AppImage (each under its own licence):
+
+_openmp_mutex 4.5 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
+adwaita-icon-theme 51.0 — LGPL-3.0-or-later OR CC-BY-SA-3.0 — https://conda.anaconda.org/conda-forge/noarch/adwaita-icon-theme-51.0-unix_0.conda
+at-spi2-atk 2.38.0 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/at-spi2-atk-2.38.0-h0630a04_3.tar.bz2
+at-spi2-core 2.40.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/at-spi2-core-2.40.3-h0630a04_0.tar.bz2
+atk-1.0 2.38.0 — LGPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/atk-1.0-2.38.0-hc5c8e38_5.conda
+bzip2 1.0.8 — bzip2-1.0.6 — https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda
+ca-certificates 2026.11.20 — ISC — https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
+cairo 1.18.6 — LGPL-2.1-only OR MPL-1.1 — https://conda.anaconda.org/conda-forge/linux-64/cairo-1.18.6-h9f5ca07_3.conda
+dbus 1.16.2 — AFL-2.1 OR GPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/dbus-1.16.2-he8c428d_2.conda
+epoxy 1.5.10 — MIT — https://conda.anaconda.org/conda-forge/linux-64/epoxy-1.5.10-h7cc23a3_3.conda
+font-ttf-dejavu-sans-mono 2.37 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hc364b38_1.conda
+font-ttf-inconsolata 3.000 — OFL-1.1 — https://conda.anaconda.org/conda-forge/noarch/font-ttf-inconsolata-3.000-hc364b38_1.conda
+font-ttf-source-code-pro 2.038 — OFL-1.1 — https://conda.anaconda.org/conda-forge/noarch/font-ttf-source-code-pro-2.038-hc364b38_1.conda
+font-ttf-ubuntu 0.83 — Ubuntu-font-1.0 — https://conda.anaconda.org/conda-forge/noarch/font-ttf-ubuntu-0.83-hc364b38_5.conda
+fontconfig 2.18.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.4-h4db4eae_0.conda
+fonts-conda-ecosystem 1 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/noarch/fonts-conda-ecosystem-1-hc364b38_1.conda
+fonts-conda-forge 1 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1.conda
+freetype 2.15.0 — GPL-2.0-only OR FTL — https://conda.anaconda.org/conda-forge/linux-64/freetype-2.15.0-h7804f48_2.conda
+fribidi 1.0.18 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/fribidi-1.0.18-h7cc23a3_0.conda
+gdk-pixbuf 2.44.8 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/gdk-pixbuf-2.44.8-he37c42e_4.conda
+glib-tools 2.90.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/glib-tools-2.90.3-h7f301a7_0.conda
+graphite2 1.3.15 — LGPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/graphite2-1.3.15-h54a6638_1.conda
+gtk3 3.24.52 — LGPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/gtk3-3.24.52-hf1e1c66_3.conda
+hicolor-icon-theme 0.17 — GPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/hicolor-icon-theme-0.17-hfc2019e_4.conda
+icu 79.1 — MIT — https://conda.anaconda.org/conda-forge/linux-64/icu-79.1-py314hb486520_0.conda
+keyutils 1.6.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/keyutils-1.6.3-hebe6cf0_2.conda
+krb5 1.22.5 — MIT — https://conda.anaconda.org/conda-forge/linux-64/krb5-1.22.5-h60a1d8a_1.conda
+ld_impl_linux-64 2.46.1 — GPL-3.0-only — https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-default_hbd61a6d_103.conda
+lerc 4.3.0 — Apache-2.0 — https://conda.anaconda.org/conda-forge/linux-64/lerc-4.3.0-he78707d_0.conda
+libbrotlicommon 1.2.1 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libbrotlicommon-1.2.1-h39a168f_1.conda
+libbrotlidec 1.2.1 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libbrotlidec-1.2.1-ha411449_1.conda
+libcups 2.4.21 — Apache-2.0 — https://conda.anaconda.org/conda-forge/linux-64/libcups-2.4.21-h78cb948_0.conda
+libdeflate 1.26 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libdeflate-1.26-h351257e_0.conda
+libdrm 2.4.134 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.134-h7cc23a3_0.conda
+libedit 3.1.20260512 — BSD-2-Clause — https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda
+libegl 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libegl-1.7.1-ha4b6fd6_0.conda
+libegl-devel 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libegl-devel-1.7.1-ha4b6fd6_0.conda
+libexpat 2.11.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda
+libffi 3.7.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
+libfreetype 2.15.0 — GPL-2.0-only OR FTL — https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-hfc2019e_2.conda
+libfreetype6 2.15.0 — GPL-2.0-only OR FTL — https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h2c64f3f_2.conda
+libgcc 16.2.0 — GPL-3.0-only WITH GCC-exception-3.1 — https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_10.conda
+libgcc-ng 16.2.0 — GPL-3.0-only WITH GCC-exception-3.1 — https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-16.2.0-h69a702a_10.conda
+libgirepository 1.86.0 — LGPL-2.0-or-later — https://conda.anaconda.org/conda-forge/linux-64/libgirepository-1.86.0-h6d5faa7_4.conda
+libgl 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libgl-1.7.1-ha4b6fd6_0.conda
+libgl-devel 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libgl-devel-1.7.1-ha4b6fd6_0.conda
+libglib 2.90.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/libglib-2.90.3-hb382ddc_0.conda
+libglvnd 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libglvnd-1.7.1-ha4b6fd6_0.conda
+libglx 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libglx-1.7.1-ha4b6fd6_0.conda
+libglx-devel 1.7.1 — LicenseRef-libglvnd — https://conda.anaconda.org/conda-forge/linux-64/libglx-devel-1.7.1-ha4b6fd6_0.conda
+libgomp 16.2.0 — GPL-3.0-only WITH GCC-exception-3.1 — https://conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_10.conda
+libharfbuzz 15.2.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_1.conda
+libharfbuzz-devel 15.2.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-devel-15.2.0-h3ca84f1_1.conda
+libiconv 1.18 — LGPL-2.1-only — https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
+libjpeg-turbo 3.2.2 — IJG AND BSD-3-Clause AND Zlib — https://conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.2-hebe6cf0_2.conda
+liblzma 5.8.5 — 0BSD — https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0.conda
+libnsl 2.0.1 — LGPL-2.1-only — https://conda.anaconda.org/conda-forge/linux-64/libnsl-2.0.1-hb9d3cd8_1.conda
+libpango 1.58.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/libpango-1.58.3-hce4e988_1.conda
+libpango-devel 1.58.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/libpango-devel-1.58.3-h0fe65e7_1.conda
+libpciaccess 0.19 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libpciaccess-0.19-hb03c661_1.conda
+libpng 1.6.59 — zlib-acknowledgement — https://conda.anaconda.org/conda-forge/linux-64/libpng-1.6.59-h922cc85_0.conda
+libpython 3.12.16 — Python-2.0 — https://conda.anaconda.org/conda-forge/linux-64/libpython-3.12.16-ha57cdbe_0_cpython.conda
+librsvg 2.62.4 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/librsvg-2.62.4-ha427ee3_0.conda
+libsqlite 3.55.0 — blessing — https://conda.anaconda.org/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
+libstdcxx 16.2.0 — GPL-3.0-only WITH GCC-exception-3.1 — https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_10.conda
+libtiff 4.7.2 — HPND — https://conda.anaconda.org/conda-forge/linux-64/libtiff-4.7.2-h6d37cbf_2.conda
+libuuid 2.42.4 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
+libwebp-base 1.6.0 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
+libxcb 1.17.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libxcb-1.17.0-hb83e432_3.conda
+libxcrypt 4.5.2 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/libxcrypt-4.5.2-hebe6cf0_0.conda
+libxkbcommon 1.13.3 — MIT AND MIT-open-group AND HPND AND HPND-sell-variant AND ISC — https://conda.anaconda.org/conda-forge/linux-64/libxkbcommon-1.13.3-h59c2f34_0.conda
+libxml2-16 2.15.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libxml2-16-2.15.4-h8e18bcb_2.conda
+libxml2 2.15.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/libxml2-2.15.4-he62e462_2.conda
+libzlib 1.3.2 — Zlib — https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-hc0fcb76_4.conda
+ncurses 6.6 — X11 AND BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda
+openssl 3.6.5 — Apache-2.0 — https://conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda
+packaging 26.4 — Apache-2.0 — https://conda.anaconda.org/conda-forge/noarch/packaging-26.4-pyhc364b38_0.conda
+pango 1.58.3 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/pango-1.58.3-h486456e_1.conda
+pcre2 10.49 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0.conda
+pip 26.3.1 — MIT — https://conda.anaconda.org/conda-forge/noarch/pip-26.3.1-pyh8b19718_0.conda
+pixman 0.46.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
+pthread-stubs 0.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/pthread-stubs-0.4-h7cc23a3_1004.conda
+pycairo 1.29.2 — LGPL-2.1-only OR MPL-1.1 — https://conda.anaconda.org/conda-forge/linux-64/pycairo-1.29.2-py312h33cdcd1_1.conda
+pygobject 3.58.2 — LGPL-2.1-or-later — https://conda.anaconda.org/conda-forge/linux-64/pygobject-3.58.2-py312hcb680a2_0.conda
+python 3.12.16 — Python-2.0 — https://conda.anaconda.org/conda-forge/linux-64/python-3.12.16-h5f976f7_0_cpython.conda
+python_abi 3.12 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/noarch/python_abi-3.12-9_cp312.conda
+readline 8.3 — GPL-3.0-only — https://conda.anaconda.org/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
+setuptools 84.2.1 — MIT — https://conda.anaconda.org/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
+tk 8.6.13 — TCL — https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
+tzdata 2026e — LicenseRef-Public-Domain — https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+wayland 1.26.0 — MIT — https://conda.anaconda.org/conda-forge/linux-64/wayland-1.26.0-hc1c935e_2.conda
+wheel 0.48.0 — MIT — https://conda.anaconda.org/conda-forge/noarch/wheel-0.48.0-pyhd8ed1ab_0.conda
+xkeyboard-config 2.48 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xkeyboard-config-2.48-hebe6cf0_1.conda
+xorg-libice 1.1.2 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libice-1.1.2-h280c20c_0.conda
+xorg-libsm 1.2.6 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libsm-1.2.6-h0d788c3_1.conda
+xorg-libx11 1.8.14 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libx11-1.8.14-hb83e432_0.conda
+xorg-libxau 1.0.12 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxau-1.0.12-h7cc23a3_2.conda
+xorg-libxcomposite 0.4.7 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxcomposite-0.4.7-h7cc23a3_1.conda
+xorg-libxcursor 1.2.3 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxcursor-1.2.3-h7cc23a3_1.conda
+xorg-libxdamage 1.1.7 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxdamage-1.1.7-h7cc23a3_0.conda
+xorg-libxdmcp 1.1.5 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxdmcp-1.1.5-h7cc23a3_2.conda
+xorg-libxext 1.3.7 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxext-1.3.7-h7cc23a3_1.conda
+xorg-libxfixes 6.0.2 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxfixes-6.0.2-h7cc23a3_1.conda
+xorg-libxi 1.8.4 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxi-1.8.4-h7cc23a3_0.conda
+xorg-libxinerama 1.1.6 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxinerama-1.1.6-hd2095e1_1.conda
+xorg-libxrandr 1.5.5 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxrandr-1.5.5-h7cc23a3_1.conda
+xorg-libxrender 0.9.13 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxrender-0.9.13-h7cc23a3_0.conda
+xorg-libxtst 1.2.6 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxtst-1.2.6-h7cc23a3_0.conda
+xorg-libxxf86vm 1.1.7 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-libxxf86vm-1.1.7-h7cc23a3_1.conda
+xorg-xorgproto 2025.1 — MIT — https://conda.anaconda.org/conda-forge/linux-64/xorg-xorgproto-2025.1-hebe6cf0_3.conda
+zstd 1.5.7 — BSD-3-Clause — https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda
